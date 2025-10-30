@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Живой Сайт</title>
+  <meta name="description" content="Интерактивный сайт с 3 секциями, фото, иконками и кнопкой Исследовать по центру." />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="shortcut icon" href="./assets/icons8-favicon-94.png" type="image/x-icon">
+</head>
+<body>
+
+  <div class="bg-animation"></div>
+  <div class="particles" id="particles"></div>
+
+  <header>
+    <div class="logo">ЖИВОЙ</div>
+    <div class="time-switcher">
+      <button class="time-btn" data-time="morning" title="Утро"><i class="fas fa-sun"></i></button>
+      <button class="time-btn active" data-time="day" title="День"><i class="fas fa-cloud-sun"></i></button>
+      <button class="time-btn" data-time="evening" title="Вечер"><i class="fas fa-star"></i></button>
+      <button class="time-btn" data-time="night" title="Ночь"><i class="fas fa-moon"></i></button>
+      <label class="auto-toggle"><input type="checkbox" id="auto-time" checked> Авто</label>
+    </div>
+  </header>
+
+  <nav class="bottom-nav">
+    <button class="nav-btn active" data-section="home"><i class="fas fa-home"></i></button>
+    <button class="nav-btn" data-section="features"><i class="fas fa-cogs"></i></button>
+    <button class="nav-btn" data-section="about"><i class="fas fa-info-circle"></i></button>
+    <button class="nav-btn open-modal"><i class="fas fa-question-circle"></i></button>
+  </nav>
+
+  <section id="home">
+    <div class="container">
+      <h1>КИБЕРПАНК</h1>
+      <p id="time-desc">День — пик энергии и света</p>
+      <div class="cta-container">
+        <button class="cta-btn open-modal"><i class="fas fa-rocket"></i> Исследовать</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="container">
+      <h2 class="section-title">ВОЗМОЖНОСТИ</h2>
+      <div class="grid">
+        <div class="card">
+          <div class="card-icon"><i class="fas fa-clock"></i></div>
+          <h3>Время</h3>
+          <p>Авто или вручную — утро, день, вечер, ночь</p>
+        </div>
+        <div class="card">
+          <div class="card-icon"><i class="fas fa-mobile-alt"></i></div>
+          <h3>Устройство</h3>
+          <p>Адаптивно на всех экранах</p>
+        </div>
+        <div class="card">
+          <div class="card-icon"><i class="fas fa-image"></i></div>
+          <h3>Фото</h3>
+          <p>Красивые неоновые изображения</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="about-content">
+        <div>
+          <h2 class="section-title">ИСТОРИЯ</h2>
+          <p>Этот сайт — не просто код. Это <strong>живое искусство</strong>.</p>
+          <p>Он дышит, реагирует, меняется. Он знает, когда ты просыпаешься — и встречает светом. Когда ты устал — даёт покой.</p>
+          <p>Это не сайт. Это <em>эмоция в пикселях</em>.</p>
+        </div>
+        <div class="about-photo">
+          <img id="theme-photo" src="./assets/cyberpunk_2077-19.jpg" alt="Неоновое будущее">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="modal" id="modal">
+    <div class="modal-content">
+      <button class="close-modal"><i class="fas fa-times"></i></button>
+      <h2>3 СЕКЦИИ + ЦЕНТР</h2>
+      <p>имеется:</p>
+      <ul>
+        <li>Кнопка «Исследовать» — по центру</li>
+        <li>Иконки на всех кнопках</li>
+        <li>3 смысловые секции</li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
